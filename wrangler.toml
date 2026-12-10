@@ -1,0 +1,23 @@
+name = "snowyypumkpin"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "z5759644"
+database_id = "94a2fd07-3067-49ca-afa3-faa87276b83b"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["*/2 * * * *", "*/1 * * * *"]
+
+[[rules]]
+type = "Text"
+globs = ["**/*.txt", "**/*.md"]
+
+[vars]
+NODE_ENV = "production"
+
+[observability]
+enabled = true
